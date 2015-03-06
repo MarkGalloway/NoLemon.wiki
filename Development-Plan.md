@@ -16,7 +16,7 @@
 - [X] Registration  
 
 **Forms:**  
-- [ ] Login 
+- [X] Login 
 - [ ] User Admin Create Form 
 - [X] Registration  
 - [ ] Change Password  
