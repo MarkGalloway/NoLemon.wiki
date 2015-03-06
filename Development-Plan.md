@@ -10,14 +10,15 @@
 ### 1. Base User Module  
 
 **Models:**  
-- User  
-- Permissions  
-- Groups (Mechanic, User, Staff)
-- Registration  
+- [X] User
+- [X] Permissions
+- [X] Groups (Mechanic, User, Staff)
+- [X] Registration  
 
 **Forms:**  
-- Login  
-- Registration  
+- Login 
+- User Admin Create Form 
+- [X] Registration  
 - Change Password  
 
 **Views:**  
@@ -28,7 +29,7 @@
 
 **Admin Views:**
 - Registration  (Add/Resend/Delete)  
-- Users  (Add/Edit)  
+- [X] Users  (Add/Edit)  
 
 **Emails:**  
 - HTML Registration/Welcome Email  
